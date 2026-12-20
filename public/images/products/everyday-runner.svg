@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Everyday Runner by Marathon Athletics">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3ddd2"/>
+      <stop offset="1" stop-color="#8d9478" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <circle cx="408" cy="508" r="128" fill="#8d9478" fill-opacity="0.07"/><circle cx="303" cy="790" r="167" fill="#8d9478" fill-opacity="0.07"/><circle cx="355" cy="330" r="193" fill="#8d9478" fill-opacity="0.07"/>
+  <line x1="0" y1="98" x2="800" y2="38" stroke="#8d9478" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="144" x2="800" y2="84" stroke="#8d9478" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="190" x2="800" y2="130" stroke="#8d9478" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="236" x2="800" y2="176" stroke="#8d9478" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="282" x2="800" y2="222" stroke="#8d9478" stroke-opacity="0.16" stroke-width="1.2"/>
+  <rect x="0" y="0" width="800" height="1000" fill="none" stroke="#4a5040" stroke-opacity="0.12" stroke-width="2"/>
+  <text x="60" y="88" font-family="Georgia, serif" font-size="26" letter-spacing="6" fill="#4a5040" fill-opacity="0.85">MARATHON ATHLETICS</text>
+  <line x1="60" y1="108" x2="740" y2="108" stroke="#4a5040" stroke-opacity="0.25"/>
+  <text x="60" y="560" font-family="Georgia, serif" font-size="52" font-style="italic" fill="#4a5040">Everyday Runner</text>
+  <text x="60" y="620" font-family="Georgia, serif" font-size="30" fill="#4a5040" fill-opacity="0.7"></text>
+  <rect x="60" y="760" width="54" height="54" rx="27" fill="#f8f8f5" stroke="#4a5040" stroke-opacity="0.4"/>
+  <text x="140" y="795" font-family="Georgia, serif" font-size="24" fill="#4a5040" fill-opacity="0.8">NOVA ATELIER</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Cotton Poplin Shirt Dress by Ivory Lane">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ded7c9"/>
+      <stop offset="1" stop-color="#b18a55" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <circle cx="-129" cy="-29" r="31" fill="#b18a55" fill-opacity="0.07"/><circle cx="106" cy="-89" r="-33" fill="#b18a55" fill-opacity="0.07"/><circle cx="-125" cy="-185" r="3" fill="#b18a55" fill-opacity="0.07"/>
+  <line x1="0" y1="97" x2="800" y2="37" stroke="#b18a55" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="143" x2="800" y2="83" stroke="#b18a55" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="189" x2="800" y2="129" stroke="#b18a55" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="235" x2="800" y2="175" stroke="#b18a55" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="281" x2="800" y2="221" stroke="#b18a55" stroke-opacity="0.16" stroke-width="1.2"/>
+  <rect x="0" y="0" width="800" height="1000" fill="none" stroke="#5c4a33" stroke-opacity="0.12" stroke-width="2"/>
+  <text x="60" y="88" font-family="Georgia, serif" font-size="26" letter-spacing="6" fill="#5c4a33" fill-opacity="0.85">IVORY LANE</text>
+  <line x1="60" y1="108" x2="740" y2="108" stroke="#5c4a33" stroke-opacity="0.25"/>
+  <text x="60" y="560" font-family="Georgia, serif" font-size="52" font-style="italic" fill="#5c4a33">Cotton Poplin</text>
+  <text x="60" y="620" font-family="Georgia, serif" font-size="30" fill="#5c4a33" fill-opacity="0.7">Shirt Dress</text>
+  <rect x="60" y="760" width="54" height="54" rx="27" fill="#f8f8f5" stroke="#5c4a33" stroke-opacity="0.4"/>
+  <text x="140" y="795" font-family="Georgia, serif" font-size="24" fill="#5c4a33" fill-opacity="0.8">NOVA ATELIER</text>
+</svg>

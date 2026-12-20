@@ -1,0 +1,22 @@
+# Nova Atelier — API container (also used for one-shot migrate/seed jobs)
+FROM node:20-alpine AS base
+WORKDIR /app
+
+# Prisma engines need openssl
+RUN apk add --no-cache openssl
+
+FROM base AS deps
+COPY package.json ./
+RUN corepack enable && npm i -g bun@1.1 && bun install
+
+FROM deps AS app
+COPY apps ./apps
+COPY packages ./packages
+COPY prisma ./prisma
+COPY scripts ./scripts
+
+# generate the Prisma client for the schema
+RUN bunx prisma generate
+
+ENV NODE_ENV=production
+CMD ["node", "apps/api/src/server.js"]

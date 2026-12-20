@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="WOMEN's Knitwear">
+  <rect width="800" height="1000" fill="#e0dcd4"/>
+  <circle cx="400" cy="430" r="240" fill="#7d8494" fill-opacity="0.22"/>
+  <circle cx="400" cy="430" r="170" fill="none" stroke="#3d4354" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="90" font-style="italic" fill="#3d4354" fill-opacity="0.8">K</text>
+  <text x="400" y="740" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#3d4354">Knitwear</text>
+  <text x="400" y="786" text-anchor="middle" font-family="Georgia, serif" font-size="20" letter-spacing="8" fill="#3d4354" fill-opacity="0.6">WOMEN'S · NOVA ATELIER</text>
+</svg>

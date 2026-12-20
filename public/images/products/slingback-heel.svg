@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Slingback Heel by Silk &amp; Stone">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8e2d6"/>
+      <stop offset="1" stop-color="#a89a82" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <circle cx="109" cy="-231" r="9" fill="#a89a82" fill-opacity="0.07"/><circle cx="-124" cy="-226" r="-47" fill="#a89a82" fill-opacity="0.07"/><circle cx="-153" cy="-114" r="-55" fill="#a89a82" fill-opacity="0.07"/>
+  <line x1="0" y1="95" x2="800" y2="35" stroke="#a89a82" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="141" x2="800" y2="81" stroke="#a89a82" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="187" x2="800" y2="127" stroke="#a89a82" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="233" x2="800" y2="173" stroke="#a89a82" stroke-opacity="0.16" stroke-width="1.2"/><line x1="0" y1="279" x2="800" y2="219" stroke="#a89a82" stroke-opacity="0.16" stroke-width="1.2"/>
+  <rect x="0" y="0" width="800" height="1000" fill="none" stroke="#54503f" stroke-opacity="0.12" stroke-width="2"/>
+  <text x="60" y="88" font-family="Georgia, serif" font-size="26" letter-spacing="6" fill="#54503f" fill-opacity="0.85">SILK &amp; STONE</text>
+  <line x1="60" y1="108" x2="740" y2="108" stroke="#54503f" stroke-opacity="0.25"/>
+  <text x="60" y="560" font-family="Georgia, serif" font-size="52" font-style="italic" fill="#54503f">Slingback Heel</text>
+  <text x="60" y="620" font-family="Georgia, serif" font-size="30" fill="#54503f" fill-opacity="0.7"></text>
+  <rect x="60" y="760" width="54" height="54" rx="27" fill="#111114" stroke="#54503f" stroke-opacity="0.4"/>
+  <text x="140" y="795" font-family="Georgia, serif" font-size="24" fill="#54503f" fill-opacity="0.8">NOVA ATELIER</text>
+</svg>

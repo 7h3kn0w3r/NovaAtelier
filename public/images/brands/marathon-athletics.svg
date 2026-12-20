@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" role="img" aria-label="Marathon Athletics monogram">
+  <rect width="400" height="200" fill="#e5e0d8"/>
+  <rect x="14" y="14" width="372" height="172" fill="none" stroke="#4a4436" stroke-opacity="0.3"/>
+  <text x="200" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="64" font-style="italic" fill="#4a4436">MA</text>
+  <text x="200" y="160" text-anchor="middle" font-family="Georgia, serif" font-size="17" letter-spacing="7" fill="#4a4436" fill-opacity="0.7">MARATHON ATHLETICS</text>
+</svg>

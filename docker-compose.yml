@@ -1,0 +1,103 @@
+# Nova Atelier — production-style stack (PostgreSQL + Redis + API + Web)
+#
+#   docker compose up -d db redis
+#   # switch Prisma provider to postgresql (docs/DATABASE.md), then:
+#   docker compose run --rm migrate
+#   docker compose run --rm seed
+#   docker compose up
+#
+# The sandbox demo runs SQLite + in-memory cache; this file is the
+# documented production topology (see DEPLOYMENT.md for the full runbook).
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: nova
+      POSTGRES_PASSWORD: nova_password
+      POSTGRES_DB: nova_atelier
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nova -d nova_atelier"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # One-shot: prisma migrate (postgreSQL migrations)
+  migrate:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://nova:nova_password@db:5432/nova_atelier?schema=public
+    command: ["bunx", "prisma", "migrate", "deploy"]
+
+  # One-shot: seed (demo personas, catalogue, interactions)
+  seed:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://nova:nova_password@db:5432/nova_atelier?schema=public
+      ALLOW_RESET_TOKEN_IN_RESPONSE: "false"
+      SEED_SMTP_PLACEHOLDER: "1"
+    command: ["node", "prisma/seed.js"]
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      API_PORT: 3001
+      DATABASE_URL: postgresql://nova:nova_password@db:5432/nova_atelier?schema=public
+      API_CORS_ORIGINS: "http://localhost:3000"
+      COOKIE_SECURE: "true"
+      ALLOW_RESET_TOKEN_IN_RESPONSE: "false"
+      REDIS_URL: redis://redis:6379
+    ports:
+      - "3001:3001"
+
+  web:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.web
+    restart: unless-stopped
+    depends_on:
+      - api
+    environment:
+      NODE_ENV: production
+      NEXT_PUBLIC_SITE_URL: "http://localhost:3000"
+      API_INTERNAL_URL: "http://api:3001"
+      NEXT_PUBLIC_API_PORT: "3001"
+      DATABASE_URL: postgresql://nova:nova_password@db:5432/nova_atelier?schema=public
+    ports:
+      - "3000:3000"
+
+volumes:
+  pgdata:

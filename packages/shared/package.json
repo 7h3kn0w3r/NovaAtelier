@@ -1,0 +1,13 @@
+{
+  "name": "@nova-atelier/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared constants and validation schemas for the Nova Atelier fashion e-commerce platform",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./constants": "./constants.js",
+    "./validation": "./validation.js"
+  }
+}
